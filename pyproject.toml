@@ -5,13 +5,20 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "kuzatuv-football-analytics"
 version = "0.1.0"
-description = "Reusable utilities for offline football video analytics"
+description = "Reusable utilities and offline inference for football video analytics"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["numpy>=1.26,<2.3"]
+dependencies = [
+  "numpy>=1.26,<2.3",
+  "opencv-python-headless>=4.10,<5",
+  "ultralytics==8.3.179",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0,<9"]
+
+[project.scripts]
+football-analytics = "football_analytics.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
