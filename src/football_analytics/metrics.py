@@ -29,7 +29,7 @@ def summarize_player_tracks(
         grouped[int(item["track_id"])].append(item)
 
     summaries: list[dict[str, Any]] = []
-    for track_id, frames in sorted(grouped.items()):
+    for track_id, frames in grouped.items():
         if len(frames) < min_frames:
             continue
 
