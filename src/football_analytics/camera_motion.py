@@ -1,6 +1,7 @@
 """Optical-flow camera motion estimation helpers."""
 
 import cv2
+import math
 import numpy as np
 
 CAMERA_MIN_FEATURES = 30
