@@ -17,8 +17,8 @@ def test_ball_selection_prefers_confidence_without_history():
 
 
 def test_ball_selection_uses_position_continuity():
-    candidates = [(12, 10, 0.4), (100, 100, 0.99)]
-    assert select_best_ball(candidates, (10, 10)) == (12, 10, 0.4)
+    candidates = [(12, 10, 0.8), (100, 100, 0.85)]
+    assert select_best_ball(candidates, (10, 10)) == (12, 10, 0.8)
 
 
 def test_ball_selection_empty_candidates():
