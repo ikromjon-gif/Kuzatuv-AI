@@ -1,0 +1,6 @@
+# Runtime dependencies used by the Colab inference script and reusable utilities
+ultralytics==8.3.179
+opencv-python-headless==4.12.0.88
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+torch>=2.2,<3
