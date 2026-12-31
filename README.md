@@ -93,6 +93,12 @@ The reusable metric helpers live in `src/football_analytics/metrics.py`. The tes
 .
 ├── footbalvideo_analysis.py       # Original Google Colab-oriented end-to-end script
 ├── src/football_analytics/
+│   ├── pipeline.py                # Portable YOLO + ByteTrack video pipeline
+│   ├── cli.py                     # football-analytics command
+│   ├── camera_motion.py
+│   ├── team_classification.py
+│   ├── ball_tracking.py
+│   ├── direction.py
 │   └── metrics.py                 # Reusable, tested player metric utilities
 ├── tests/
 │   └── test_metrics.py
@@ -115,8 +121,8 @@ The reusable metric helpers live in `src/football_analytics/metrics.py`. The tes
 
 - [x] Document current capabilities and limitations
 - [x] Add dependency manifest and automated tests
-- [x] Extract reusable player-metric aggregation helpers
-- [ ] Refactor inference into a local, configurable CLI
+- [x] Extract reusable vision and player-metric helpers
+- [x] Add a local configurable YOLO + ByteTrack CLI pipeline
 - [ ] Add sample footage and reproducible demo artifacts with appropriate usage rights
 - [ ] Add pitch calibration and real-world movement estimates
 - [ ] Add a FastAPI service and analytics dashboard
